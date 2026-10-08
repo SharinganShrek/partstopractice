@@ -1,58 +1,34 @@
-'use client';
-
-import { useEffect } from 'react';
-import { useParams, useRouter, useSearchParams } from 'next/navigation';
-import Link from 'next/link';
+import type { Metadata } from 'next';
+import { notFound } from 'next/navigation';
 import { getCourseById } from '@/lib/courses';
 import { getTestByCourseId } from '@/lib/tests';
-import TestQuestionCard from '../../../components/TestQuestionCard';
-import PageSection from '../../../components/PageSection';
-import { useLanguage } from '../../../components/LanguageContext';
-import type { SupportedLanguage } from '@/lib/i18n/config';
+import { parseContentLang, quizPageMetadata } from '@/lib/seo';
+import QuizRunner from './QuizRunner';
 
-export default function CourseTestPage() {
-  const params = useParams();
-  const router = useRouter();
-  const searchParams = useSearchParams();
-  const { language, t } = useLanguage();
-  const courseId = params.courseId as string;
-  const contentLangParam = searchParams.get('contentLang');
-  const contentLanguage = (contentLangParam as SupportedLanguage | null) ?? language;
+type QuizProps = {
+  params: Promise<{ courseId: string }>;
+  searchParams: Promise<{ contentLang?: string | string[] }>;
+};
 
-  const course = getCourseById(courseId, contentLanguage);
-  const questions = course ? getTestByCourseId(course.id, contentLanguage) : undefined;
-
-  useEffect(() => {
-    if (!course || !questions?.length) {
-      router.push('/tests');
-    }
-  }, [course, questions, router]);
-
+export async function generateMetadata({ params, searchParams }: QuizProps): Promise<Metadata> {
+  const { courseId } = await params;
+  const query = await searchParams;
+  const contentLang = parseContentLang(query.contentLang);
+  const course = getCourseById(courseId, contentLang);
+  const questions = course ? getTestByCourseId(course.id, contentLang) : undefined;
   if (!course || !questions?.length) {
-    return null;
+    return { title: 'Quiz bulunamadı', robots: { index: false, follow: false } };
   }
+  return quizPageMetadata(course, contentLang);
+}
 
-  return (
-    <div className="bg-white min-h-screen">
-      <PageSection variant="cream" animate={false}>
-        <Link
-          href="/tests"
-          className="inline-flex items-center gap-2 text-primary hover:text-primary-dark font-semibold mb-6 text-sm"
-        >
-          <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-            <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 19l-7-7 7-7" />
-          </svg>
-          {t('quizzes.backToQuizzes')}
-        </Link>
-        <h1 className="font-display text-2xl md:text-3xl font-bold text-text-body">{course.title}</h1>
-        <p className="text-sm text-text-muted mt-1 mb-8">{t('quizzes.practiceQuiz')}</p>
-        <p className="text-text-muted mb-8">{t('quizzes.instruction')}</p>
-        <div className="space-y-4">
-          {questions.map((q, index) => (
-            <TestQuestionCard key={index} question={q} index={index} />
-          ))}
-        </div>
-      </PageSection>
-    </div>
-  );
+export default async function Page({ params, searchParams }: QuizProps) {
+  const { courseId } = await params;
+  const query = await searchParams;
+  const contentLang = parseContentLang(query.contentLang);
+  const course = getCourseById(courseId, contentLang);
+  const questions = course ? getTestByCourseId(course.id, contentLang) : undefined;
+  if (!course || !questions?.length) notFound();
+
+  return <QuizRunner contentLang={contentLang} />;
 }

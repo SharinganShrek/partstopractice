@@ -19,7 +19,7 @@ const translations: Record<SupportedLanguage, Record<string, string>> = {
     'hero.subtitle': 'IMC#4191 × Khan Academy Türkiye',
     'hero.title': 'FIRST Parts to Practice',
     'hero.description':
-      'FRC ve FIRST için tanıtım içerikleri, birçok dilde video dersler ve interaktif quizler.',
+      'Khan Academy Türkiye ve IMC#4191 ile ücretsiz FIRST dersleri: FTC, FRC ve FLL videoları ve interaktif quizler.',
 
     // Stats
     'stats.languages.value': '10+',
@@ -34,7 +34,7 @@ const translations: Record<SupportedLanguage, Record<string, string>> = {
     // Courses
     'courses.title': 'Dersler',
     'courses.description':
-      'Önce seçtiğiniz site dilindeki videolar, ardından diğer diller sırayla listelenir. Doğrudan alıştırma quize geçebilirsiniz; tek dilde listelemek için Dersler sayfasındaki filtreyi kullanın.',
+      'FTC, FRC ve FLL video dersleri. Seçtiğiniz dil önce gelir, ardından diğer diller listelenir. Her karttan quiz’e geçebilirsiniz.',
     'courses.practiceQuiz': 'Quiz',
     'courses.backToCourses': 'Derslere dön',
 
@@ -54,7 +54,7 @@ const translations: Record<SupportedLanguage, Record<string, string>> = {
     // Tests / Quizzes
     'quizzes.title': 'Quizler',
     'quizzes.description':
-      'Bir ders seçerek alıştırma quizine başlayın.',
+      'FIRST, FTC, FRC ve FLL ders quizleri. Bir ders seçip öğrendiklerinizi pekiştirin.',
     'quizzes.questions': '10 soru',
     'quizzes.backToQuizzes': 'Quizlere dön',
     'quizzes.practiceQuiz': 'Alıştırma Quizi',
@@ -73,6 +73,7 @@ const translations: Record<SupportedLanguage, Record<string, string>> = {
     'footer.quizzes': 'Quizler',
     'footer.submitVideo': 'Video gönder',
     'footer.contact': 'İletişim',
+    'footer.blurb': 'Ücretsiz FIRST, FTC, FRC ve FLL video dersleri ve quizler.',
     'footer.copyright': '© 2026 FIRST Parts to Practice. Tüm hakları saklıdır.',
 
     // Language selector
@@ -113,7 +114,7 @@ const translations: Record<SupportedLanguage, Record<string, string>> = {
     'hero.subtitle': 'IMC#4191 × Khan Academy Türkiye',
     'hero.title': 'FIRST Parts to Practice',
     'hero.description':
-      'Introductory FRC and FIRST coursework, video lessons and interactive quizzes to support learning.',
+      'Free FIRST lessons from IMC#4191 and Khan Academy Türkiye: FTC, FRC, and FLL videos plus interactive quizzes in 13 languages.',
 
     'stats.languages.value': '10+',
     'stats.languages.label': 'Languages',
@@ -126,7 +127,7 @@ const translations: Record<SupportedLanguage, Record<string, string>> = {
 
     'courses.title': 'Courses',
     'courses.description':
-      'Videos in your selected site language are listed first, then each other language in order. Jump to a practice quiz from any card; use the Courses page filter to show a single language.',
+      'FIRST video lessons for FTC, FRC, and FLL. Your language is listed first, then the other languages. Open a practice quiz from any card.',
     'courses.practiceQuiz': 'Practice quiz',
     'courses.backToCourses': 'Back to courses',
 
@@ -144,7 +145,7 @@ const translations: Record<SupportedLanguage, Record<string, string>> = {
 
     'quizzes.title': 'Quizzes',
     'quizzes.description':
-      'Select a course to start its practice quiz.',
+      'Practice quizzes for the FIRST, FTC, FRC, and FLL lessons. Pick a course to review what you watched.',
     'quizzes.questions': '10 questions',
     'quizzes.backToQuizzes': 'Back to quizzes',
     'quizzes.practiceQuiz': 'Practice quiz',
@@ -161,6 +162,7 @@ const translations: Record<SupportedLanguage, Record<string, string>> = {
     'footer.quizzes': 'Quizzes',
     'footer.submitVideo': 'Submit a video',
     'footer.contact': 'Contact',
+    'footer.blurb': 'Free FIRST, FTC, FRC, and FLL video lessons and quizzes.',
     'footer.copyright': '© 2026 FIRST Parts to Practice. All rights reserved.',
 
     'language.select': 'Select language',
@@ -197,7 +199,7 @@ const translations: Record<SupportedLanguage, Record<string, string>> = {
 
     'hero.subtitle': 'IMC#4191 × Khan Academy Türkiye',
     'hero.title': 'FIRST Parts to Practice',
-    'hero.description': 'FRC 和 FIRST 入门课程, , 视频课程和互动测验帮助您学习。',
+    'hero.description': 'Khan Academy Türkiye 与 IMC#4191 的免费 FIRST 课程：FTC、FRC 与 FLL 视频课和互动测验。',
 
     'stats.languages.value': '10+',
     'stats.languages.label': '种语言',
@@ -274,7 +276,7 @@ const translations: Record<SupportedLanguage, Record<string, string>> = {
 
     'hero.subtitle': 'IMC#4191 × Khan Academy Türkiye',
     'hero.title': 'FIRST Parts to Practice',
-    'hero.description': 'קורסי מבוא ל-FRC ו-FIRST, שיעורי וידאו וחידונים אינטראקטיביים לתמיכה בלמידה.',
+    'hero.description': 'שיעורי FIRST בחינם מ-Khan Academy Türkiye ו-IMC#4191: סרטוני FTC, FRC ו-FLL וחידונים.',
 
     'stats.languages.value': '10+',
     'stats.languages.label': 'שפות',
@@ -352,7 +354,7 @@ const translations: Record<SupportedLanguage, Record<string, string>> = {
     'hero.subtitle': 'IMC#4191 × Khan Academy Türkiye',
     'hero.title': 'FIRST Parts to Practice',
     'hero.description':
-      'Einführende FRC- und FIRST-Kurse, Videolektionen und interaktive Quizze zur Unterstützung des Lernens.',
+      'Kostenlose FIRST-Lektionen von IMC#4191 und Khan Academy Türkiye: FTC-, FRC- und FLL-Videos und Quizze.',
 
     'stats.languages.value': '10+',
     'stats.languages.label': 'Sprachen',
@@ -433,7 +435,7 @@ const translations: Record<SupportedLanguage, Record<string, string>> = {
     'hero.subtitle': 'IMC#4191 × Khan Academy Türkiye',
     'hero.title': 'FIRST Parts to Practice',
     'hero.description':
-      'Wprowadzające kursy FRC i FIRST, lekcje wideo i interaktywne quizy wspierające naukę.',
+      'Bezpłatne lekcje FIRST od IMC#4191 i Khan Academy Türkiye: filmy FTC, FRC i FLL oraz quizy.',
 
     'stats.languages.value': '10+',
     'stats.languages.label': 'Języków',
@@ -514,7 +516,7 @@ const translations: Record<SupportedLanguage, Record<string, string>> = {
     'hero.subtitle': 'IMC#4191 × Khan Academy Türkiye',
     'hero.title': 'FIRST Parts to Practice',
     'hero.description':
-      'دورات تمهيدية في FRC وFIRST, دروس فيديو واختبارات تفاعلية لدعم التعلم.',
+      'دروس FIRST مجانية من IMC#4191 وKhan Academy Türkiye: فيديوهات FTC وFRC وFLL واختبارات.',
 
     'stats.languages.value': '10+',
     'stats.languages.label': 'لغات',
@@ -592,7 +594,7 @@ const translations: Record<SupportedLanguage, Record<string, string>> = {
     'hero.subtitle': 'IMC#4191 × Khan Academy Türkiye',
     'hero.title': 'FIRST Parts to Practice',
     'hero.description':
-      'FRC और FIRST परिचयात्मक पाठ्यक्रम, वीडियो पाठ और इंटरैक्टिव क्विज़ सीखने में सहायता के लिए।',
+      'IMC#4191 और Khan Academy Türkiye के मुफ़्त FIRST पाठ: FTC, FRC और FLL वीडियो और क्विज़।',
 
     'stats.languages.value': '10+',
     'stats.languages.label': 'भाषाएँ',
@@ -670,7 +672,7 @@ const translations: Record<SupportedLanguage, Record<string, string>> = {
     'hero.subtitle': 'IMC#4191 × Khan Academy Türkiye',
     'hero.title': 'FIRST Parts to Practice',
     'hero.description':
-      'Cursos introductorios de FRC y FIRST, lecciones en video y cuestionarios interactivos para apoyar el aprendizaje.',
+      'Lecciones FIRST gratuitas de IMC#4191 y Khan Academy Türkiye: videos de FTC, FRC y FLL, y cuestionarios.',
 
     'stats.languages.value': '10+',
     'stats.languages.label': 'Idiomas',
@@ -751,7 +753,7 @@ const translations: Record<SupportedLanguage, Record<string, string>> = {
     'hero.subtitle': 'IMC#4191 × Khan Academy Türkiye',
     'hero.title': 'FIRST Parts to Practice',
     'hero.description':
-      'Corsi introduttivi FRC e FIRST, lezioni video e quiz interattivi per supportare l\'apprendimento.',
+      'Lezioni FIRST gratuite di IMC#4191 e Khan Academy Türkiye: video FTC, FRC e FLL e quiz.',
 
     'stats.languages.value': '10+',
     'stats.languages.label': 'Lingue',
@@ -832,7 +834,7 @@ const translations: Record<SupportedLanguage, Record<string, string>> = {
     'hero.subtitle': 'IMC#4191 × Khan Academy Türkiye',
     'hero.title': 'FIRST Parts to Practice',
     'hero.description':
-      'Kozi za utangulizi za FRC na FIRST, masomo ya video na majaribio ya maingiliano kusaidia kujifunza.',
+      'Masomo ya FIRST bila malipo kutoka IMC#4191 na Khan Academy Türkiye: video za FTC, FRC na FLL, na majaribio.',
 
     'stats.languages.value': '10+',
     'stats.languages.label': 'Lugha',
@@ -912,7 +914,7 @@ const translations: Record<SupportedLanguage, Record<string, string>> = {
     'hero.subtitle': 'IMC#4191 × Khan Academy Türkiye',
     'hero.title': 'FIRST Parts to Practice',
     'hero.description':
-      'Вводные курсы FRC и FIRST, видеоуроки и интерактивные тесты для поддержки обучения.',
+      'Бесплатные уроки FIRST от IMC#4191 и Khan Academy Türkiye: видео FTC, FRC и FLL и тесты.',
 
     'stats.languages.value': '10+',
     'stats.languages.label': 'Языков',
@@ -993,7 +995,7 @@ const translations: Record<SupportedLanguage, Record<string, string>> = {
     'hero.subtitle': 'IMC#4191 × Khan Academy Türkiye',
     'hero.title': 'FIRST Parts to Practice',
     'hero.description':
-      'Cours d\'introduction FRC et FIRST, leçons vidéo et quiz interactifs pour soutenir l\'apprentissage.',
+      'Leçons FIRST gratuites d’IMC#4191 et Khan Academy Türkiye : vidéos FTC, FRC et FLL, et quiz.',
 
     'stats.languages.value': '10+',
     'stats.languages.label': 'Langues',

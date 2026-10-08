@@ -9,7 +9,7 @@ import {
   type ReactNode,
 } from 'react';
 import type { SupportedLanguage } from '@/lib/i18n/config';
-import { DEFAULT_LANGUAGE } from '@/lib/i18n/config';
+import { DEFAULT_LANGUAGE, getLanguageInfo } from '@/lib/i18n/config';
 import translations from '@/lib/i18n/translations';
 
 interface LanguageContextValue {
@@ -29,15 +29,17 @@ const STORAGE_KEY = 'ptp-language';
 
 export function LanguageProvider({ children }: { children: ReactNode }) {
   const [language, setLanguageState] = useState<SupportedLanguage>(DEFAULT_LANGUAGE);
-  const [ready, setReady] = useState(false);
 
   useEffect(() => {
     const stored = localStorage.getItem(STORAGE_KEY) as SupportedLanguage | null;
-    if (stored && translations[stored]) {
+    if (stored && translations[stored] && stored !== language) {
       setLanguageState(stored);
+      return;
     }
-    setReady(true);
-  }, []);
+    const info = getLanguageInfo(language);
+    document.documentElement.lang = language;
+    document.documentElement.dir = info.dir;
+  }, [language]);
 
   const setLanguage = useCallback((lang: SupportedLanguage) => {
     setLanguageState(lang);
@@ -50,10 +52,6 @@ export function LanguageProvider({ children }: { children: ReactNode }) {
     },
     [language]
   );
-
-  if (!ready) {
-    return null;
-  }
 
   return (
     <LanguageContext.Provider value={{ language, setLanguage, t }}>

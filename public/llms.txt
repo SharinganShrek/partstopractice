@@ -1,0 +1,31 @@
+# FIRST Parts to Practice
+
+> Free FIRST, FTC, FRC, and FLL lessons from IMC#4191 and Khan Academy Türkiye. Video lessons and quizzes in 13 languages.
+
+This is not the official FIRST website. Registration, game manuals, and rule updates stay on firstinspires.org.
+
+## Start here
+
+- [FIRST, FTC, FRC ve FLL dersleri](https://first.partstopractice.org/#programlar)
+- [Tüm dersler](https://first.partstopractice.org/courses)
+- [Quizler](https://first.partstopractice.org/tests)
+
+## Turkish lessons
+
+- [FIRST yarışmalarına giriş](https://first.partstopractice.org/courses/1?contentLang=tr)
+- [FIRST LEGO League (FLL)](https://first.partstopractice.org/courses/2?contentLang=tr)
+- [FIRST Tech Challenge (FTC)](https://first.partstopractice.org/courses/3?contentLang=tr)
+- [FIRST vakfı ve değerleri](https://first.partstopractice.org/courses/4?contentLang=tr)
+- [FRC gönüllülük ve ödüller](https://first.partstopractice.org/courses/5?contentLang=tr)
+- [FRC takım rolleri](https://first.partstopractice.org/courses/6?contentLang=tr)
+- [FRC şase ve tekerlekler](https://first.partstopractice.org/courses/10?contentLang=tr)
+- [Dişliler ve dişli kutuları](https://first.partstopractice.org/courses/9?contentLang=tr)
+
+## English lessons
+
+- [Introduction to FIRST](https://first.partstopractice.org/courses/1?contentLang=en)
+- [FIRST LEGO League (FLL)](https://first.partstopractice.org/courses/2?contentLang=en)
+- [FIRST Tech Challenge (FTC)](https://first.partstopractice.org/courses/3?contentLang=en)
+- [FIRST foundation and values](https://first.partstopractice.org/courses/4?contentLang=en)
+- [FRC volunteering and awards](https://first.partstopractice.org/courses/5?contentLang=en)
+- [FRC team roles](https://first.partstopractice.org/courses/6?contentLang=en)
