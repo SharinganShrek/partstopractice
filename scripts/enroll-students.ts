@@ -64,6 +64,8 @@ merve.zng.93@gmail.com
 ozdemirebru233@gmail.com
 ilknuruzunlar@gmail.com
 dilberhardal@gmail.com
+bns.4853@gmail.com
+celil_kiroglu@hotmail.com
 `.trim();
 
 const supabase = createClient(
