@@ -1,7 +1,7 @@
 import nodemailer from 'nodemailer';
 import { buildLoginEmailHtml } from '@/lib/lms/login-email';
 
-const LOGIN_SUBJECT = 'IMC 4191 X KhanAcademy Türkiye FIRST Yaz Kampı: Giriş Bağlantınız';
+const LOGIN_SUBJECT = 'IMC 4191 × Khan Academy Türkçe FIRST Yaz Kampı: Giriş Bağlantınız';
 
 function getSmtpPass(): string | undefined {
   const raw = process.env.SMTP_PASS?.trim();

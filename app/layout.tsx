@@ -17,7 +17,7 @@ const oswald = Oswald({
 export const metadata: Metadata = {
   title: 'FIRST Parts to Practice',
   description:
-    'IMC#4191 and Khan Academy Türkiye: introductory FRC and FIRST lessons, videos and interactive quizzes.',
+    'IMC#4191 and Khan Academy Türkçe: introductory FRC and FIRST lessons, videos and interactive quizzes.',
   icons: {
     icon: [{ url: '/favicon.png', type: 'image/png' }],
     apple: [{ url: '/favicon.png', type: 'image/png' }],

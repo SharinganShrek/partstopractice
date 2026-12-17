@@ -72,7 +72,7 @@ export default function CertificateVerifyPage({
               <p className="text-xs text-text-muted mt-2 break-all">Kod: {code}</p>
             </div>
             <p className="text-xs text-text-muted mt-4">
-              IMC 4191 × Khan Academy Türkiye onaylı sertifika
+              IMC 4191 × Khan Academy Türkçe onaylı sertifika
             </p>
           </>
         ) : (

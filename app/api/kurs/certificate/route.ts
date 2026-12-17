@@ -66,7 +66,7 @@ export async function POST() {
 
   const pdfBytes = await generateCertificatePdf({
     studentName,
-    courseName: 'Khan Academy × FIRST Yaz Kursu',
+    courseName: 'Khan Academy Türkçe × FIRST Yaz Kursu',
     averageScore: stats.averageScore,
     issuedDate: new Date(),
     verifyUrl,

@@ -16,7 +16,7 @@ const translations: Record<SupportedLanguage, Record<string, string>> = {
     'nav.submit': 'Video Gönder',
 
     // Hero
-    'hero.subtitle': 'IMC#4191 × Khan Academy Türkiye',
+    'hero.subtitle': 'IMC#4191 × Khan Academy Türkçe',
     'hero.title': 'FIRST Parts to Practice',
     'hero.description':
       'FRC ve FIRST için tanıtım içerikleri, birçok dilde video dersler ve interaktif quizler.',
@@ -110,7 +110,7 @@ const translations: Record<SupportedLanguage, Record<string, string>> = {
     'nav.quizzes': 'Quizzes',
     'nav.submit': 'Submit Video',
 
-    'hero.subtitle': 'IMC#4191 × Khan Academy Türkiye',
+    'hero.subtitle': 'IMC#4191 × Khan Academy Türkçe',
     'hero.title': 'FIRST Parts to Practice',
     'hero.description':
       'Introductory FRC and FIRST coursework, video lessons and interactive quizzes to support learning.',
@@ -195,7 +195,7 @@ const translations: Record<SupportedLanguage, Record<string, string>> = {
     'nav.quizzes': '测验',
     'nav.submit': '提交视频',
 
-    'hero.subtitle': 'IMC#4191 × Khan Academy Türkiye',
+    'hero.subtitle': 'IMC#4191 × Khan Academy Türkçe',
     'hero.title': 'FIRST Parts to Practice',
     'hero.description': 'FRC 和 FIRST 入门课程, , 视频课程和互动测验帮助您学习。',
 
@@ -272,7 +272,7 @@ const translations: Record<SupportedLanguage, Record<string, string>> = {
     'nav.quizzes': 'חידונים',
     'nav.submit': 'שליחת וידאו',
 
-    'hero.subtitle': 'IMC#4191 × Khan Academy Türkiye',
+    'hero.subtitle': 'IMC#4191 × Khan Academy Türkçe',
     'hero.title': 'FIRST Parts to Practice',
     'hero.description': 'קורסי מבוא ל-FRC ו-FIRST, שיעורי וידאו וחידונים אינטראקטיביים לתמיכה בלמידה.',
 
@@ -349,7 +349,7 @@ const translations: Record<SupportedLanguage, Record<string, string>> = {
     'nav.quizzes': 'Quizze',
     'nav.submit': 'Video einreichen',
 
-    'hero.subtitle': 'IMC#4191 × Khan Academy Türkiye',
+    'hero.subtitle': 'IMC#4191 × Khan Academy Türkçe',
     'hero.title': 'FIRST Parts to Practice',
     'hero.description':
       'Einführende FRC- und FIRST-Kurse, Videolektionen und interaktive Quizze zur Unterstützung des Lernens.',
@@ -430,7 +430,7 @@ const translations: Record<SupportedLanguage, Record<string, string>> = {
     'nav.quizzes': 'Quizy',
     'nav.submit': 'Wyślij wideo',
 
-    'hero.subtitle': 'IMC#4191 × Khan Academy Türkiye',
+    'hero.subtitle': 'IMC#4191 × Khan Academy Türkçe',
     'hero.title': 'FIRST Parts to Practice',
     'hero.description':
       'Wprowadzające kursy FRC i FIRST, lekcje wideo i interaktywne quizy wspierające naukę.',
@@ -511,7 +511,7 @@ const translations: Record<SupportedLanguage, Record<string, string>> = {
     'nav.quizzes': 'الاختبارات',
     'nav.submit': 'إرسال فيديو',
 
-    'hero.subtitle': 'IMC#4191 × Khan Academy Türkiye',
+    'hero.subtitle': 'IMC#4191 × Khan Academy Türkçe',
     'hero.title': 'FIRST Parts to Practice',
     'hero.description':
       'دورات تمهيدية في FRC وFIRST, دروس فيديو واختبارات تفاعلية لدعم التعلم.',
@@ -589,7 +589,7 @@ const translations: Record<SupportedLanguage, Record<string, string>> = {
     'nav.quizzes': 'क्विज़',
     'nav.submit': 'वीडियो भेजें',
 
-    'hero.subtitle': 'IMC#4191 × Khan Academy Türkiye',
+    'hero.subtitle': 'IMC#4191 × Khan Academy Türkçe',
     'hero.title': 'FIRST Parts to Practice',
     'hero.description':
       'FRC और FIRST परिचयात्मक पाठ्यक्रम, वीडियो पाठ और इंटरैक्टिव क्विज़ सीखने में सहायता के लिए।',
@@ -667,7 +667,7 @@ const translations: Record<SupportedLanguage, Record<string, string>> = {
     'nav.quizzes': 'Cuestionarios',
     'nav.submit': 'Enviar video',
 
-    'hero.subtitle': 'IMC#4191 × Khan Academy Türkiye',
+    'hero.subtitle': 'IMC#4191 × Khan Academy Türkçe',
     'hero.title': 'FIRST Parts to Practice',
     'hero.description':
       'Cursos introductorios de FRC y FIRST, lecciones en video y cuestionarios interactivos para apoyar el aprendizaje.',
@@ -748,7 +748,7 @@ const translations: Record<SupportedLanguage, Record<string, string>> = {
     'nav.quizzes': 'Quiz',
     'nav.submit': 'Invia video',
 
-    'hero.subtitle': 'IMC#4191 × Khan Academy Türkiye',
+    'hero.subtitle': 'IMC#4191 × Khan Academy Türkçe',
     'hero.title': 'FIRST Parts to Practice',
     'hero.description':
       'Corsi introduttivi FRC e FIRST, lezioni video e quiz interattivi per supportare l\'apprendimento.',
@@ -829,7 +829,7 @@ const translations: Record<SupportedLanguage, Record<string, string>> = {
     'nav.quizzes': 'Majaribio',
     'nav.submit': 'Tuma video',
 
-    'hero.subtitle': 'IMC#4191 × Khan Academy Türkiye',
+    'hero.subtitle': 'IMC#4191 × Khan Academy Türkçe',
     'hero.title': 'FIRST Parts to Practice',
     'hero.description':
       'Kozi za utangulizi za FRC na FIRST, masomo ya video na majaribio ya maingiliano kusaidia kujifunza.',
@@ -909,7 +909,7 @@ const translations: Record<SupportedLanguage, Record<string, string>> = {
     'nav.quizzes': 'Тесты',
     'nav.submit': 'Отправить видео',
 
-    'hero.subtitle': 'IMC#4191 × Khan Academy Türkiye',
+    'hero.subtitle': 'IMC#4191 × Khan Academy Türkçe',
     'hero.title': 'FIRST Parts to Practice',
     'hero.description':
       'Вводные курсы FRC и FIRST, видеоуроки и интерактивные тесты для поддержки обучения.',
@@ -990,7 +990,7 @@ const translations: Record<SupportedLanguage, Record<string, string>> = {
     'nav.quizzes': 'Quiz',
     'nav.submit': 'Envoyer une vidéo',
 
-    'hero.subtitle': 'IMC#4191 × Khan Academy Türkiye',
+    'hero.subtitle': 'IMC#4191 × Khan Academy Türkçe',
     'hero.title': 'FIRST Parts to Practice',
     'hero.description':
       'Cours d\'introduction FRC et FIRST, leçons vidéo et quiz interactifs pour soutenir l\'apprentissage.',

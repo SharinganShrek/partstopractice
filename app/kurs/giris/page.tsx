@@ -40,7 +40,7 @@ export default function KursLoginPage() {
             Yaz Kursu Girişi
           </h1>
           <p className="text-text-muted text-sm">
-            Khan Academy × FIRST Yaz Kursu: kayıtlı e-posta adresinizle giriş yapın.
+            Khan Academy Türkçe × FIRST Yaz Kursu: kayıtlı e-posta adresinizle giriş yapın.
           </p>
         </div>
 
