@@ -1,0 +1,29 @@
+# Promote latest main to Vercel Production so first.partstopractice.org updates.
+# One-time setup: create a Deploy Hook in Vercel (Project → Settings → Git → Deploy Hooks,
+# branch main), then add repository secret VERCEL_DEPLOY_HOOK with the hook URL.
+name: Vercel production deploy
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+concurrency:
+  group: vercel-production-${{ github.sha }}
+  cancel-in-progress: true
+
+jobs:
+  deploy-production:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Trigger Vercel production deployment
+        env:
+          DEPLOY_HOOK: ${{ secrets.VERCEL_DEPLOY_HOOK }}
+        run: |
+          if [ -z "$DEPLOY_HOOK" ]; then
+            echo "::warning::VERCEL_DEPLOY_HOOK secret is not set. Skipping production deploy."
+            echo "Add a Deploy Hook URL in GitHub repo secrets to update first.partstopractice.org."
+            exit 0
+          fi
+          curl -fsS -X POST "$DEPLOY_HOOK"
+          echo "Vercel deploy hook triggered."
