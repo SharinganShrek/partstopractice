@@ -1,4 +1,4 @@
--- LMS schema for Khan Academy Yaz Kursu
+-- LMS schema for Khan Academy Türkçe Yaz Kursu
 
 -- Profiles (extends auth.users)
 create table if not exists public.profiles (

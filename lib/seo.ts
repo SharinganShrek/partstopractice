@@ -6,14 +6,14 @@ import { LANGUAGES, type SupportedLanguage } from './i18n/config';
 export const SITE_URL = 'https://first.partstopractice.org';
 export const SITE_NAME = 'FIRST Parts to Practice';
 
-export const HOME_TITLE = 'FIRST FTC, FRC ve FLL Dersleri | Khan Academy Türkiye';
+export const HOME_TITLE = 'FIRST FTC, FRC ve FLL Dersleri | Khan Academy Türkçe';
 
 export const HOME_DESCRIPTION =
-  'IMC#4191 ve Khan Academy Türkiye ile ücretsiz FIRST dersleri: FTC, FRC ve FLL video anlatımı, quiz ve 13 dilde robotik eğitimi.';
+  'IMC#4191 ve Khan Academy Türkçe ile ücretsiz FIRST dersleri: FTC, FRC ve FLL video anlatımı, quiz ve 13 dilde robotik eğitimi.';
 
 export const DEFAULT_KEYWORDS = [
   'Khan Academy',
-  'Khan Academy Türkiye',
+  'Khan Academy Türkçe',
   'FIRST',
   'FIRST Robotics',
   'FTC',
@@ -173,7 +173,7 @@ export function siteJsonLd() {
           'FRC',
           'FIRST LEGO League',
           'FLL',
-          'Khan Academy Türkiye',
+          'Khan Academy Türkçe',
         ],
         sameAs: [
           'https://www.youtube.com/@FIRSTPartstoPractice',

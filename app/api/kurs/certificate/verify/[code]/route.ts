@@ -28,7 +28,7 @@ export async function GET(
 
     return NextResponse.json({
       studentName: profile?.full_name ?? 'Öğrenci',
-      courseName: 'Khan Academy × FIRST Yaz Kursu',
+      courseName: 'Khan Academy Türkçe × FIRST Yaz Kursu',
       averageScore: Number(cert.average_score),
       issuedAt: cert.issued_at,
       verificationCode: cert.verification_code,

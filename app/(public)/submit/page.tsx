@@ -6,7 +6,7 @@ import { pageMetadata } from '@/lib/seo';
 export const metadata: Metadata = pageMetadata({
   title: 'FIRST ders videosu gönder',
   description:
-    'FTC, FRC veya FLL eğitim videonuzu FIRST Parts to Practice’e gönderin. Khan Academy Türkiye ve IMC#4191 derslerine eklenmeden önce incelenir.',
+    'FTC, FRC veya FLL eğitim videonuzu FIRST Parts to Practice’e gönderin. Khan Academy Türkçe ve IMC#4191 derslerine eklenmeden önce incelenir.',
   path: '/submit',
   lang: 'tr',
 });

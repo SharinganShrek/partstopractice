@@ -31,7 +31,7 @@ Canlı sitede bugün:
 - Hakkında, iletişim ve yazar sayfası yok
 - `/kurs` öğrenci paneli public ağacın içinde; noindex yok
 
-Güç: IMC#4191 × Khan Academy Türkiye, 13 dilde video, interaktif quiz, Chief Delphi duyurusu (Nisan 2026), YouTube @FIRSTPartstoPractice.
+Güç: IMC#4191 × Khan Academy Türkçe, 13 dilde video, interaktif quiz, Chief Delphi duyurusu (Nisan 2026), YouTube @FIRSTPartstoPractice.
 
 ## Rakipler
 
@@ -80,7 +80,7 @@ Dönüşüm: ders sayfasından quiz başlatma ve video gönderim formu. `/kurs` 
 
 ## E-E-A-T
 
-- Hakkında sayfası: Takım 4191, Khan Academy Türkiye’nin gerçek rolü, iletişim
+- Hakkında sayfası: Takım 4191, Khan Academy Türkçe’nin gerçek rolü, iletişim
 - Mentor biyografileri (faz 4)
 - Her teknik cümle firstinspires.org veya sezon kılavuzuna dayanır
 - Düzeltme notu: yanlış yaş aralığı veya kural bulunursa sayfada tarih düşülür

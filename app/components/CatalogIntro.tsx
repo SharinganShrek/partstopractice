@@ -3,7 +3,7 @@ import Link from 'next/link';
 const copy = {
   courses: {
     title: 'FIRST, FTC, FRC ve FLL dersleri',
-    body: 'Khan Academy Türkiye ve IMC#4191 iş birliğiyle ücretsiz video dersler. FIRST Tech Challenge (FTC), FIRST Robotics Competition (FRC) ve FIRST LEGO League (FLL) ayrı derslerdir. Dil filtresi 13 dili açar.',
+    body: 'Khan Academy Türkçe ve IMC#4191 iş birliğiyle ücretsiz video dersler. FIRST Tech Challenge (FTC), FIRST Robotics Competition (FRC) ve FIRST LEGO League (FLL) ayrı derslerdir. Dil filtresi 13 dili açar.',
   },
   quizzes: {
     title: 'FIRST, FTC ve FRC ders quizleri',
@@ -21,7 +21,7 @@ export default function CatalogIntro({ kind }: { kind: keyof typeof copy }) {
   return (
     <section className="bg-white" lang="tr">
       <div className="max-w-7xl mx-auto px-4 md:px-6 pt-10 md:pt-14">
-        <p className="text-sm font-semibold text-primary mb-3">Khan Academy Türkiye × IMC#4191</p>
+        <p className="text-sm font-semibold text-primary mb-3">Khan Academy Türkçe × IMC#4191</p>
         <div className="section-heading-bar mb-4" />
         <h1 className="font-display text-3xl md:text-4xl font-bold text-text-body leading-tight max-w-3xl">
           {section.title}

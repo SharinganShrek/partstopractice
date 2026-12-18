@@ -20,7 +20,7 @@ Her link **“Bağlantısı olan herkes görüntüleyebilir”** olmalı.
 
 ## Tam import (ileri)
 
-1. Download [Khan Academy Yaz Kampı Drive folder](https://drive.google.com/drive/folders/1nt8u6OOTNsEDiEMhQQZfGFGWDVr21QIK?usp=sharing) into `content/drive-import/`.
+1. Download [Khan Academy Türkçe Yaz Kampı Drive folder](https://drive.google.com/drive/folders/1nt8u6OOTNsEDiEMhQQZfGFGWDVr21QIK?usp=sharing) into `content/drive-import/`.
 2. `npm run import:drive`
 3. `content/drive-urls.csv` doldur (veya `video-links.json` kullan)
 4. `npm run merge:drive` then `npm run seed:lms -- --reset`

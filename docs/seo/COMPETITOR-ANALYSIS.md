@@ -93,6 +93,6 @@ Zaten duran: Chief Delphi duyurusu.
 - frcturkiye.org kaynak listesi
 - FTC Türkiye kaynakları
 - Okul ve 4191’in mentorluk yaptığı takımların siteleri
-- Khan Academy Türkiye iş birliği sayfası, ilişkinin gerçek kapsamı kadar
+- Khan Academy Türkçe iş birliği sayfası, ilişkinin gerçek kapsamı kadar
 
 Satın alınmış link ve takas ağı yok.

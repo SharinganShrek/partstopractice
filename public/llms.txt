@@ -1,6 +1,6 @@
 # FIRST Parts to Practice
 
-> Free FIRST, FTC, FRC, and FLL lessons from IMC#4191 and Khan Academy Türkiye. Video lessons and quizzes in 13 languages.
+> Free FIRST, FTC, FRC, and FLL lessons from IMC#4191 and Khan Academy Türkçe. Video lessons and quizzes in 13 languages.
 
 This is not the official FIRST website. Registration, game manuals, and rule updates stay on firstinspires.org.
 

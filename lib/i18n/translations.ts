@@ -16,10 +16,10 @@ const translations: Record<SupportedLanguage, Record<string, string>> = {
     'nav.submit': 'Video Gönder',
 
     // Hero
-    'hero.subtitle': 'IMC#4191 × Khan Academy Türkiye',
+    'hero.subtitle': 'IMC#4191 × Khan Academy Türkçe',
     'hero.title': 'FIRST Parts to Practice',
     'hero.description':
-      'Khan Academy Türkiye ve IMC#4191 ile ücretsiz FIRST dersleri: FTC, FRC ve FLL videoları ve interaktif quizler.',
+      'Khan Academy Türkçe ve IMC#4191 ile ücretsiz FIRST dersleri: FTC, FRC ve FLL videoları ve interaktif quizler.',
 
     // Stats
     'stats.languages.value': '10+',
@@ -111,10 +111,10 @@ const translations: Record<SupportedLanguage, Record<string, string>> = {
     'nav.quizzes': 'Quizzes',
     'nav.submit': 'Submit Video',
 
-    'hero.subtitle': 'IMC#4191 × Khan Academy Türkiye',
+    'hero.subtitle': 'IMC#4191 × Khan Academy Türkçe',
     'hero.title': 'FIRST Parts to Practice',
     'hero.description':
-      'Free FIRST lessons from IMC#4191 and Khan Academy Türkiye: FTC, FRC, and FLL videos plus interactive quizzes in 13 languages.',
+      'Free FIRST lessons from IMC#4191 and Khan Academy Türkçe: FTC, FRC, and FLL videos plus interactive quizzes in 13 languages.',
 
     'stats.languages.value': '10+',
     'stats.languages.label': 'Languages',
@@ -197,9 +197,9 @@ const translations: Record<SupportedLanguage, Record<string, string>> = {
     'nav.quizzes': '测验',
     'nav.submit': '提交视频',
 
-    'hero.subtitle': 'IMC#4191 × Khan Academy Türkiye',
+    'hero.subtitle': 'IMC#4191 × Khan Academy Türkçe',
     'hero.title': 'FIRST Parts to Practice',
-    'hero.description': 'Khan Academy Türkiye 与 IMC#4191 的免费 FIRST 课程：FTC、FRC 与 FLL 视频课和互动测验。',
+    'hero.description': 'Khan Academy Türkçe 与 IMC#4191 的免费 FIRST 课程：FTC、FRC 与 FLL 视频课和互动测验。',
 
     'stats.languages.value': '10+',
     'stats.languages.label': '种语言',
@@ -274,9 +274,9 @@ const translations: Record<SupportedLanguage, Record<string, string>> = {
     'nav.quizzes': 'חידונים',
     'nav.submit': 'שליחת וידאו',
 
-    'hero.subtitle': 'IMC#4191 × Khan Academy Türkiye',
+    'hero.subtitle': 'IMC#4191 × Khan Academy Türkçe',
     'hero.title': 'FIRST Parts to Practice',
-    'hero.description': 'שיעורי FIRST בחינם מ-Khan Academy Türkiye ו-IMC#4191: סרטוני FTC, FRC ו-FLL וחידונים.',
+    'hero.description': 'שיעורי FIRST בחינם מ-Khan Academy Türkçe ו-IMC#4191: סרטוני FTC, FRC ו-FLL וחידונים.',
 
     'stats.languages.value': '10+',
     'stats.languages.label': 'שפות',
@@ -351,10 +351,10 @@ const translations: Record<SupportedLanguage, Record<string, string>> = {
     'nav.quizzes': 'Quizze',
     'nav.submit': 'Video einreichen',
 
-    'hero.subtitle': 'IMC#4191 × Khan Academy Türkiye',
+    'hero.subtitle': 'IMC#4191 × Khan Academy Türkçe',
     'hero.title': 'FIRST Parts to Practice',
     'hero.description':
-      'Kostenlose FIRST-Lektionen von IMC#4191 und Khan Academy Türkiye: FTC-, FRC- und FLL-Videos und Quizze.',
+      'Kostenlose FIRST-Lektionen von IMC#4191 und Khan Academy Türkçe: FTC-, FRC- und FLL-Videos und Quizze.',
 
     'stats.languages.value': '10+',
     'stats.languages.label': 'Sprachen',
@@ -432,10 +432,10 @@ const translations: Record<SupportedLanguage, Record<string, string>> = {
     'nav.quizzes': 'Quizy',
     'nav.submit': 'Wyślij wideo',
 
-    'hero.subtitle': 'IMC#4191 × Khan Academy Türkiye',
+    'hero.subtitle': 'IMC#4191 × Khan Academy Türkçe',
     'hero.title': 'FIRST Parts to Practice',
     'hero.description':
-      'Bezpłatne lekcje FIRST od IMC#4191 i Khan Academy Türkiye: filmy FTC, FRC i FLL oraz quizy.',
+      'Bezpłatne lekcje FIRST od IMC#4191 i Khan Academy Türkçe: filmy FTC, FRC i FLL oraz quizy.',
 
     'stats.languages.value': '10+',
     'stats.languages.label': 'Języków',
@@ -513,10 +513,10 @@ const translations: Record<SupportedLanguage, Record<string, string>> = {
     'nav.quizzes': 'الاختبارات',
     'nav.submit': 'إرسال فيديو',
 
-    'hero.subtitle': 'IMC#4191 × Khan Academy Türkiye',
+    'hero.subtitle': 'IMC#4191 × Khan Academy Türkçe',
     'hero.title': 'FIRST Parts to Practice',
     'hero.description':
-      'دروس FIRST مجانية من IMC#4191 وKhan Academy Türkiye: فيديوهات FTC وFRC وFLL واختبارات.',
+      'دروس FIRST مجانية من IMC#4191 وKhan Academy Türkçe: فيديوهات FTC وFRC وFLL واختبارات.',
 
     'stats.languages.value': '10+',
     'stats.languages.label': 'لغات',
@@ -591,10 +591,10 @@ const translations: Record<SupportedLanguage, Record<string, string>> = {
     'nav.quizzes': 'क्विज़',
     'nav.submit': 'वीडियो भेजें',
 
-    'hero.subtitle': 'IMC#4191 × Khan Academy Türkiye',
+    'hero.subtitle': 'IMC#4191 × Khan Academy Türkçe',
     'hero.title': 'FIRST Parts to Practice',
     'hero.description':
-      'IMC#4191 और Khan Academy Türkiye के मुफ़्त FIRST पाठ: FTC, FRC और FLL वीडियो और क्विज़।',
+      'IMC#4191 और Khan Academy Türkçe के मुफ़्त FIRST पाठ: FTC, FRC और FLL वीडियो और क्विज़।',
 
     'stats.languages.value': '10+',
     'stats.languages.label': 'भाषाएँ',
@@ -669,10 +669,10 @@ const translations: Record<SupportedLanguage, Record<string, string>> = {
     'nav.quizzes': 'Cuestionarios',
     'nav.submit': 'Enviar video',
 
-    'hero.subtitle': 'IMC#4191 × Khan Academy Türkiye',
+    'hero.subtitle': 'IMC#4191 × Khan Academy Türkçe',
     'hero.title': 'FIRST Parts to Practice',
     'hero.description':
-      'Lecciones FIRST gratuitas de IMC#4191 y Khan Academy Türkiye: videos de FTC, FRC y FLL, y cuestionarios.',
+      'Lecciones FIRST gratuitas de IMC#4191 y Khan Academy Türkçe: videos de FTC, FRC y FLL, y cuestionarios.',
 
     'stats.languages.value': '10+',
     'stats.languages.label': 'Idiomas',
@@ -750,10 +750,10 @@ const translations: Record<SupportedLanguage, Record<string, string>> = {
     'nav.quizzes': 'Quiz',
     'nav.submit': 'Invia video',
 
-    'hero.subtitle': 'IMC#4191 × Khan Academy Türkiye',
+    'hero.subtitle': 'IMC#4191 × Khan Academy Türkçe',
     'hero.title': 'FIRST Parts to Practice',
     'hero.description':
-      'Lezioni FIRST gratuite di IMC#4191 e Khan Academy Türkiye: video FTC, FRC e FLL e quiz.',
+      'Lezioni FIRST gratuite di IMC#4191 e Khan Academy Türkçe: video FTC, FRC e FLL e quiz.',
 
     'stats.languages.value': '10+',
     'stats.languages.label': 'Lingue',
@@ -831,10 +831,10 @@ const translations: Record<SupportedLanguage, Record<string, string>> = {
     'nav.quizzes': 'Majaribio',
     'nav.submit': 'Tuma video',
 
-    'hero.subtitle': 'IMC#4191 × Khan Academy Türkiye',
+    'hero.subtitle': 'IMC#4191 × Khan Academy Türkçe',
     'hero.title': 'FIRST Parts to Practice',
     'hero.description':
-      'Masomo ya FIRST bila malipo kutoka IMC#4191 na Khan Academy Türkiye: video za FTC, FRC na FLL, na majaribio.',
+      'Masomo ya FIRST bila malipo kutoka IMC#4191 na Khan Academy Türkçe: video za FTC, FRC na FLL, na majaribio.',
 
     'stats.languages.value': '10+',
     'stats.languages.label': 'Lugha',
@@ -911,10 +911,10 @@ const translations: Record<SupportedLanguage, Record<string, string>> = {
     'nav.quizzes': 'Тесты',
     'nav.submit': 'Отправить видео',
 
-    'hero.subtitle': 'IMC#4191 × Khan Academy Türkiye',
+    'hero.subtitle': 'IMC#4191 × Khan Academy Türkçe',
     'hero.title': 'FIRST Parts to Practice',
     'hero.description':
-      'Бесплатные уроки FIRST от IMC#4191 и Khan Academy Türkiye: видео FTC, FRC и FLL и тесты.',
+      'Бесплатные уроки FIRST от IMC#4191 и Khan Academy Türkçe: видео FTC, FRC и FLL и тесты.',
 
     'stats.languages.value': '10+',
     'stats.languages.label': 'Языков',
@@ -992,10 +992,10 @@ const translations: Record<SupportedLanguage, Record<string, string>> = {
     'nav.quizzes': 'Quiz',
     'nav.submit': 'Envoyer une vidéo',
 
-    'hero.subtitle': 'IMC#4191 × Khan Academy Türkiye',
+    'hero.subtitle': 'IMC#4191 × Khan Academy Türkçe',
     'hero.title': 'FIRST Parts to Practice',
     'hero.description':
-      'Leçons FIRST gratuites d’IMC#4191 et Khan Academy Türkiye : vidéos FTC, FRC et FLL, et quiz.',
+      'Leçons FIRST gratuites d’IMC#4191 et Khan Academy Türkçe : vidéos FTC, FRC et FLL, et quiz.',
 
     'stats.languages.value': '10+',
     'stats.languages.label': 'Langues',

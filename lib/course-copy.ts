@@ -117,11 +117,11 @@ export function courseSummary(id: number, lang: SupportedLanguage): string {
 
 export function courseMetaDescription(id: number, lang: SupportedLanguage): string {
   const summary = courseSummary(id, lang);
-  const credit = ' Khan Academy Türkiye × IMC#4191.';
+  const credit = ' Khan Academy Türkçe × IMC#4191.';
   if (!summary) {
     return lang === 'tr'
-      ? 'Ücretsiz FIRST, FTC, FRC ve FLL dersi. Khan Academy Türkiye × IMC#4191.'
-      : 'Free FIRST, FTC, FRC, and FLL lesson. Khan Academy Türkiye × IMC#4191.';
+      ? 'Ücretsiz FIRST, FTC, FRC ve FLL dersi. Khan Academy Türkçe × IMC#4191.'
+      : 'Free FIRST, FTC, FRC, and FLL lesson. Khan Academy Türkçe × IMC#4191.';
   }
   if (/khan academy/i.test(summary)) return summary;
   const combined = `${summary}${credit}`;

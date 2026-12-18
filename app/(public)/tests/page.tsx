@@ -6,7 +6,7 @@ import { pageMetadata } from '@/lib/seo';
 export const metadata: Metadata = pageMetadata({
   title: 'FIRST, FTC ve FRC ders quizleri',
   description:
-    'FIRST, FTC, FRC ve FLL ders quizleri. Khan Academy Türkiye ve IMC#4191 video derslerinden sonra kısa alıştırmalar.',
+    'FIRST, FTC, FRC ve FLL ders quizleri. Khan Academy Türkçe ve IMC#4191 video derslerinden sonra kısa alıştırmalar.',
   path: '/tests',
   lang: 'tr',
 });

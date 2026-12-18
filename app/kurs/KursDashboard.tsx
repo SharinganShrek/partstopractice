@@ -120,7 +120,7 @@ export default function KursDashboard({
             Yaz Kursu Paneli
           </h1>
           <p className="text-text-muted text-sm mt-1">
-            IMC 4191 × Khan Academy Türkiye: Tinkercad & Arduino Programı
+            IMC 4191 × Khan Academy Türkçe: Tinkercad & Arduino Programı
           </p>
         </div>
         <div className="flex flex-wrap gap-2">

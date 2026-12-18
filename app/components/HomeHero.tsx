@@ -69,11 +69,11 @@ function PartnerLogos() {
       </span>
       <div className="flex flex-col items-center gap-2">
         <span className="text-[10px] font-semibold uppercase tracking-widest text-text-muted">
-          Khan Academy
+          Khan Academy Türkçe
         </span>
         <Image
-          src="/62a63a8403a870b920cbfd4a.png"
-          alt="Khan Academy"
+          src="/khan-academy-turkce-logo.png"
+          alt="Khan Academy Türkçe"
           width={320}
           height={160}
           className="h-24 sm:h-28 md:h-32 w-auto max-w-[280px] object-contain drop-shadow-sm"

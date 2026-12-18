@@ -31,7 +31,7 @@ export default function ProgramGuide() {
   return (
     <section id="programlar" className="bg-surface-cream py-16 md:py-24" lang="tr">
       <div className="max-w-7xl mx-auto px-4 md:px-6">
-        <p className="text-sm font-semibold text-primary mb-3">Khan Academy Türkiye × IMC#4191</p>
+        <p className="text-sm font-semibold text-primary mb-3">Khan Academy Türkçe × IMC#4191</p>
         <div className="section-heading-bar mb-4" />
         <h2 className="font-display text-3xl md:text-4xl font-bold text-text-body leading-tight max-w-3xl">
           FIRST, FTC, FRC ve FLL dersleri

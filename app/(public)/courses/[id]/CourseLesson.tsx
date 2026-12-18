@@ -51,8 +51,8 @@ export default function CourseLesson({ contentLang }: { contentLang: SupportedLa
         <h1 className="font-display text-2xl md:text-3xl font-bold text-text-body mb-4">{course.title}</h1>
         <p className="text-sm text-text-muted mb-4">
           {contentLang === 'tr'
-            ? 'IMC#4191 ve Khan Academy Türkiye iş birliğiyle hazırlanan ücretsiz FIRST dersi.'
-            : 'A free FIRST lesson from IMC#4191 and Khan Academy Türkiye.'}
+            ? 'IMC#4191 ve Khan Academy Türkçe iş birliğiyle hazırlanan ücretsiz FIRST dersi.'
+            : 'A free FIRST lesson from IMC#4191 and Khan Academy Türkçe.'}
         </p>
         {course.description && (
           <p className="text-text-muted text-base leading-relaxed max-w-3xl mb-8">{course.description}</p>

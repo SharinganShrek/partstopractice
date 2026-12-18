@@ -24,7 +24,7 @@ export const metadata: Metadata = {
   description: HOME_DESCRIPTION,
   keywords: DEFAULT_KEYWORDS,
   applicationName: SITE_NAME,
-  authors: [{ name: 'IMC#4191' }, { name: 'Khan Academy Türkiye' }],
+  authors: [{ name: 'IMC#4191' }, { name: 'Khan Academy Türkçe' }],
   creator: 'IMC#4191',
   openGraph: {
     type: 'website',

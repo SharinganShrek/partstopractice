@@ -100,7 +100,7 @@ Footer: hakkında, iletişim, video gönder, programlar. Öğrenci girişi `/kur
 | Hakkında | AboutPage, Organization |
 | İletişim | ContactPage |
 
-Organization `sameAs`: Chief Delphi duyurusu, YouTube kanalı. `name`: FIRST Parts to Practice. `description`: IMC#4191 ve Khan Academy Türkiye iş birliği; resmi FIRST sitesi değildir.
+Organization `sameAs`: Chief Delphi duyurusu, YouTube kanalı. `name`: FIRST Parts to Practice. `description`: IMC#4191 ve Khan Academy Türkçe iş birliği; resmi FIRST sitesi değildir.
 
 FAQPage zengin sonuç için kullanılmaz (Mayıs 2026 itibarıyla emekli). Görünür soru-cevap ders gövdesinde durur.
 

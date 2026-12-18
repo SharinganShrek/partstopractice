@@ -43,7 +43,7 @@ Bağımlılık: Faz 1 URL şeması.
 - 4 Türkçe atölye rehberi
 - Performans: LCP 2,5 sn altı, INP 200 ms altı, CLS 0,1 altı
 - `llms.txt` yalnızca kapıdan geçen URL’ler
-- İçerik oturduktan sonra kaynak listesi talebi: FRC Türkiye, FTC Türkiye, mentorluk yapılan takımlar, Khan Academy Türkiye sayfası
+- İçerik oturduktan sonra kaynak listesi talebi: FRC Türkiye, FTC Türkiye, mentorluk yapılan takımlar, Khan Academy Türkçe sayfası
 
 Başarı: yaklaşık 70 kaliteli URL, aylık 2.000 organik oturum hedefi, 20 referans alan adı.
 
@@ -78,7 +78,7 @@ Başarı: 60 marka dışı sorgu ilk 10’da; TR, EN, ES ve AR program farkı sa
 | --- | --- |
 | İnce çeviri | 400 kelime ve benzersiz title yoksa sitemap’e girmez |
 | Marka çakışması | Title’da “FIRST dersleri”, Organization sameAs |
-| Resmi site izlenimi | “IMC#4191 × Khan Academy Türkiye”; FIRST ticari marka notu |
+| Resmi site izlenimi | “IMC#4191 × Khan Academy Türkçe”; FIRST ticari marka notu |
 | Kapalı alanın dizine girmesi | robots + noindex, sitemap’te sıfır `/kurs` URL’si |
 | Eskiyen kural | Sayfada son kontrol tarihi; yıllık skor yazılmaz |
 

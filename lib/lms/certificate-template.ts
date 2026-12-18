@@ -104,7 +104,7 @@ export async function generateCertificatePdf(data: CertificateData): Promise<Uin
     color: lightGray,
   });
 
-  page.drawText('IMC 4191 x Khan Academy Turkiye', {
+  page.drawText('IMC 4191 x Khan Academy Turkce', {
     x: width / 2 - 120,
     y: 95,
     size: 11,

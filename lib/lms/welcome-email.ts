@@ -37,7 +37,7 @@ export function buildWelcomeEmailHtml(loginUrl: string = WELCOME_LOGIN_URL): str
           <tr>
             <td style="background:#7a0019;padding:28px 32px;">
               <h1 style="margin:0;color:#ffffff;font-size:20px;font-weight:bold;line-height:1.35;">
-                IMC 4191 X KhanAcademy Türkiye FIRST Yaz Kampı
+                IMC 4191 × Khan Academy Türkçe FIRST Yaz Kampı
               </h1>
               <p style="margin:8px 0 0;color:#f5f5dc;font-size:14px;">Yaz Kampımıza Hoş Geldin! ❤️🐙</p>
             </td>
@@ -79,7 +79,7 @@ export function buildWelcomeEmailHtml(loginUrl: string = WELCOME_LOGIN_URL): str
           <tr>
             <td style="padding:20px 32px;background:#f8f9fa;border-top:1px solid #e9ecef;">
               <p style="margin:0;color:#868e96;font-size:12px;line-height:1.5;">
-                IMC 4191 X KhanAcademy Türkiye FIRST Yaz Kampı
+                IMC 4191 × Khan Academy Türkçe FIRST Yaz Kampı
               </p>
             </td>
           </tr>
