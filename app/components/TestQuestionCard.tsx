@@ -2,23 +2,25 @@
 
 import { useState } from 'react';
 import type { Question } from '@/lib/tests';
+import type { SupportedLanguage } from '@/lib/i18n/config';
 import { useLanguage } from './LanguageContext';
 
 interface TestQuestionCardProps {
   question: Question;
   index: number;
+  contentLang: SupportedLanguage;
 }
 
-export default function TestQuestionCard({ question, index }: TestQuestionCardProps) {
+export default function TestQuestionCard({ question, index, contentLang }: TestQuestionCardProps) {
   const [selectedOption, setSelectedOption] = useState<string | null>(null);
-  const { language, t } = useLanguage();
+  const { t } = useLanguage();
 
   const isRevealed = selectedOption !== null;
 
   return (
     <div className="card overflow-hidden">
       <div className="p-4 md:p-5 bg-surface-cream/50">
-        <p className="font-medium text-text-body mb-4" lang={language}>
+        <p className="font-medium text-text-body mb-4" lang={contentLang}>
           {index + 1}. {question.question}
         </p>
         <div className="space-y-2">
@@ -34,7 +36,6 @@ export default function TestQuestionCard({ question, index }: TestQuestionCardPr
                 type="button"
                 onClick={() => setSelectedOption(opt.key)}
                 disabled={isRevealed}
-                lang={language}
                 className={`w-full text-left px-4 py-3 rounded-lg border-2 transition-all flex flex-col sm:flex-row gap-2 sm:gap-3 sm:items-start ${
                   showCorrect
                     ? 'border-green-600 bg-green-50 text-green-800'
@@ -46,7 +47,7 @@ export default function TestQuestionCard({ question, index }: TestQuestionCardPr
                 } ${isRevealed ? 'cursor-default' : 'cursor-pointer'}`}
               >
                 <span className="font-semibold text-primary shrink-0">{opt.key})</span>
-                <span className="min-w-0 break-words">{opt.text}</span>
+                <span lang={contentLang} className="min-w-0 break-words">{opt.text}</span>
                 {showCorrect && (
                   <span className="sm:ml-auto text-green-600 font-medium shrink-0">
                     {t('question.correct')}

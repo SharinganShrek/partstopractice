@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import JsonLd from '../../../components/JsonLd';
 import { getCourseById } from '@/lib/courses';
+import { getTestByCourseId } from '@/lib/tests';
 import { courseJsonLd, coursePageMetadata, parseContentLang } from '@/lib/seo';
 import CourseLesson from './CourseLesson';
 
@@ -16,7 +17,7 @@ export async function generateMetadata({ params, searchParams }: LessonProps): P
   const contentLang = parseContentLang(query.contentLang);
   const course = getCourseById(id, contentLang);
   if (!course) {
-    return { title: 'Ders bulunamadı', robots: { index: false, follow: false } };
+    return { title: contentLang === 'tr' ? 'Ders bulunamadı' : 'Lesson not found', robots: { index: false, follow: false } };
   }
   return coursePageMetadata(course, contentLang);
 }
@@ -31,7 +32,12 @@ export default async function Page({ params, searchParams }: LessonProps) {
   return (
     <>
       <JsonLd data={courseJsonLd(course, contentLang)} />
-      <CourseLesson contentLang={contentLang} />
+      <CourseLesson
+        key={`${contentLang}-${course.id}`}
+        course={course}
+        contentLang={contentLang}
+        questions={getTestByCourseId(course.id, contentLang)}
+      />
     </>
   );
 }

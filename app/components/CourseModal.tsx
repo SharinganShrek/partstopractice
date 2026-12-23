@@ -19,7 +19,7 @@ interface CourseModalProps {
 }
 
 export default function CourseModal({ course, onClose }: CourseModalProps) {
-  const { t } = useLanguage();
+  const { language, t } = useLanguage();
 
   useEffect(() => {
     const handleEscape = (e: KeyboardEvent) => {
@@ -74,7 +74,7 @@ export default function CourseModal({ course, onClose }: CourseModalProps) {
               <div className="w-full h-full flex items-center justify-center">
                 <iframe
                   className="w-full h-full max-w-full max-h-full"
-                  src={`https://www.youtube.com/embed/${course.youtubeId}?autoplay=1&rel=0`}
+                  src={`https://www.youtube.com/embed/${course.youtubeId}?autoplay=1&rel=0&hl=${language}`}
                   title={course.title}
                   allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
                   allowFullScreen

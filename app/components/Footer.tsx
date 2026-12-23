@@ -16,9 +16,9 @@ export default function Footer() {
               <Image
                 src="/imc-4191-logo.png"
                 alt="IMC 4191"
-                width={56}
+                width={83}
                 height={56}
-                className="h-14 w-14 rounded-md object-cover"
+                className="h-14 w-auto object-contain"
               />
               <div>
                 <p className="font-display font-bold text-lg leading-none">#4191</p>
@@ -77,7 +77,7 @@ export default function Footer() {
               </li>
               <li>
                 <Link href="/#programlar" className="text-white/75 hover:text-white transition-colors">
-                  {language === 'tr' ? 'FIRST dersleri' : 'FIRST lessons'}
+                  {t('guide.title')}
                 </Link>
               </li>
             </ul>

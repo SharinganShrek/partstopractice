@@ -1,6 +1,7 @@
 'use client';
 
 import { getTotalVideoCountAcrossLanguages } from '@/lib/courses';
+import { LANGUAGES } from '@/lib/i18n/config';
 import { useLanguage } from './LanguageContext';
 
 export default function StatsStrip() {
@@ -9,7 +10,7 @@ export default function StatsStrip() {
 
   const primaryStats = [
     {
-      value: t('stats.languages.value'),
+      value: LANGUAGES.length,
       label: t('stats.languages.label'),
       sub: t('stats.languages.sub'),
     },

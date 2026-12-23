@@ -3,7 +3,7 @@ import type { SupportedLanguage } from './i18n/config';
 const copy: Record<number, Partial<Record<SupportedLanguage, string>>> = {
   1: {
     tr: 'FIRST yarışmalarına giriş dersi: FLL, FTC ve FRC programlarının farkı, yaş grupları ve rookie takımın ilk adımı.',
-    en: 'Introduction to FIRST competitions: how FLL, FTC, and FRC differ, who they are for, and how a rookie team starts.',
+    en: 'Compare FLL, FTC and FRC, find out who can take part and learn how to start a team.',
     zh: 'FIRST 比赛入门课：FLL、FTC 与 FRC 的区别、年龄段，以及新队伍如何起步。',
     he: 'שיעור מבוא לתחרויות FIRST: ההבדל בין FLL, FTC ו-FRC, קבוצות הגיל והצעד הראשון של קבוצה חדשה.',
     de: 'Einführung in FIRST-Wettbewerbe: Unterschied zwischen FLL, FTC und FRC, Altersgruppen und der erste Schritt eines Rookie-Teams.',
@@ -18,7 +18,7 @@ const copy: Record<number, Partial<Record<SupportedLanguage, string>>> = {
   },
   2: {
     tr: 'FIRST LEGO League (FLL) dersi: LEGO robot, takım çalışması, proje ve turnuva düzeni.',
-    en: 'FIRST LEGO League (FLL) lesson: the LEGO robot, teamwork, the project, and how a tournament runs.',
+    en: 'See how teams build a LEGO robot, work on an innovation project and prepare for a tournament.',
     zh: 'FIRST LEGO League（FLL）课：乐高机器人、团队合作、项目与比赛流程。',
     he: 'שיעור FIRST LEGO League (FLL): רובוט לגו, עבודת צוות, פרויקט ומהלך התחרות.',
     de: 'FIRST LEGO League (FLL): LEGO-Roboter, Teamarbeit, Projekt und Turnierablauf.',
@@ -33,7 +33,7 @@ const copy: Record<number, Partial<Record<SupportedLanguage, string>>> = {
   },
   3: {
     tr: 'FIRST Tech Challenge (FTC) dersi: FTC robotu, otonom dönem, sürücü kontrolü ve takım rolleri.',
-    en: 'FIRST Tech Challenge (FTC) lesson: the FTC robot, autonomous play, driver control, and team roles.',
+    en: 'Learn how an FTC robot runs on its own, how drivers take over and what each team member does.',
     zh: 'FIRST Tech Challenge（FTC）课：FTC 机器人、自动阶段、手动驾驶与队伍角色。',
     he: 'שיעור FIRST Tech Challenge (FTC): רובוט FTC, שלב אוטונומי, נהיגה ותפקידים בקבוצה.',
     de: 'FIRST Tech Challenge (FTC): der FTC-Roboter, Autonomie, Fahrersteuerung und Teamrollen.',
@@ -48,7 +48,7 @@ const copy: Record<number, Partial<Record<SupportedLanguage, string>>> = {
   },
   4: {
     tr: 'FIRST vakfı ve değerleri dersi: Gracious Professionalism, Coopertition ve takım kültürü.',
-    en: 'FIRST foundation and values: Gracious Professionalism, Coopertition, and how a team treats others.',
+    en: 'See how teams put Gracious Professionalism and Coopertition into practice at FIRST events.',
     zh: 'FIRST 基金会与价值观：Gracious Professionalism、Coopertition 与队伍文化。',
     he: 'שיעור על קרן FIRST וערכיה: Gracious Professionalism, Coopertition ותרבות הקבוצה.',
     de: 'FIRST-Stiftung und Werte: Gracious Professionalism, Coopertition und Teamkultur.',
@@ -63,7 +63,7 @@ const copy: Record<number, Partial<Record<SupportedLanguage, string>>> = {
   },
   5: {
     tr: 'FRC gönüllülüğü ve ödüller dersi: hakem, koç, jüri ve öğrencilerin yarışma günündeki işi.',
-    en: 'FRC volunteering and awards: what referees, judges, coaches, and students do on event day.',
+    en: 'Find out what referees, judges, coaches and students do at an FRC event and how awards work.',
     zh: 'FRC 志愿者与奖项：裁判、评委、教练和学生在比赛日各自做什么。',
     he: 'שיעור התנדבות ופרסים ב-FRC: שופטים, מאמנים ותלמידים ביום התחרות.',
     de: 'FRC-Ehrenamt und Auszeichnungen: Schiedsrichter, Judges, Coaches und Schüler am Wettkampftag.',
@@ -78,7 +78,7 @@ const copy: Record<number, Partial<Record<SupportedLanguage, string>>> = {
   },
   6: {
     tr: 'FRC takım içi görev dağılımı: mekanik, elektronik, yazılım, işletme ve iletişim rolleri.',
-    en: 'FRC team roles: mechanical, electrical, programming, business, and outreach on one team.',
+    en: 'Explore roles in mechanical design, electronics, programming, business and outreach on an FRC team.',
     zh: 'FRC 团队角色：机械、电气、编程、运营和外联如何分工。',
     he: 'חלוקת תפקידים בקבוצת FRC: מכניקה, חשמל, תכנות, ניהול והסברה.',
     de: 'FRC-Teamrollen: Mechanik, Elektronik, Programmierung, Business und Öffentlichkeitsarbeit.',

@@ -4,6 +4,7 @@ import { useState, useEffect } from 'react';
 import Link from 'next/link';
 import Image from 'next/image';
 import { usePathname } from 'next/navigation';
+import { indexPageCopy } from '@/lib/seo';
 import LanguageSelector from './LanguageSelector';
 import { useLanguage } from './LanguageContext';
 
@@ -12,13 +13,22 @@ const NAV_LINKS = [
   { href: '/courses', key: 'nav.courses' as const },
   { href: '/tests', key: 'nav.quizzes' as const },
   { href: '/submit', key: 'nav.submit' as const },
-  { href: '/kurs/giris', key: null, label: 'Yaz Kursu' },
+  { href: '/kurs/giris', key: 'nav.summerCourse' },
 ];
 
 export default function Header() {
-  const { t } = useLanguage();
+  const { language, t } = useLanguage();
   const pathname = usePathname();
   const [mobileOpen, setMobileOpen] = useState(false);
+
+  useEffect(() => {
+    // Index pages are static. Lesson and quiz titles come from their contentLang URL.
+    if (pathname === '/' || pathname === '/courses' || pathname === '/tests' || pathname === '/submit') {
+      const { title, description } = indexPageCopy(pathname, language);
+      document.title = title;
+      document.querySelector('meta[name="description"]')?.setAttribute('content', description);
+    }
+  }, [language, pathname]);
 
   useEffect(() => {
     document.body.style.overflow = mobileOpen ? 'hidden' : '';
@@ -40,9 +50,9 @@ export default function Header() {
             <Image
               src="/imc-4191-logo.png"
               alt="IMC 4191"
-              width={44}
+              width={65}
               height={44}
-              className="h-11 w-11 rounded-md object-cover"
+              className="h-11 w-auto object-contain"
             />
             <div className="leading-none">
               <span className="font-display font-bold text-lg text-primary">#4191</span>
@@ -52,9 +62,9 @@ export default function Header() {
             </div>
           </Link>
 
-          <div className="hidden lg:flex items-center gap-2">
-            <nav className="flex items-center gap-1">
-              {NAV_LINKS.map(({ href, key, label }) => (
+          <div className="flex items-center gap-2">
+            <nav className="hidden lg:flex items-center gap-1">
+              {NAV_LINKS.map(({ href, key }) => (
                 <Link
                   key={href}
                   href={href}
@@ -64,20 +74,17 @@ export default function Header() {
                       : 'text-text-muted hover:text-primary'
                   }`}
                 >
-                  {label ?? t(key!)}
+                  {t(key)}
                 </Link>
               ))}
             </nav>
             <LanguageSelector />
-          </div>
-
-          <div className="flex lg:hidden items-center gap-2">
-            <LanguageSelector compact />
             <button
               type="button"
               onClick={() => setMobileOpen(true)}
-              className="rounded-full p-2 text-text-muted hover:bg-surface-cream transition-colors"
-              aria-label="Open menu"
+              className="lg:hidden rounded-full p-2 text-text-muted hover:bg-surface-cream transition-colors"
+              aria-label={t('nav.menu')}
+              aria-expanded={mobileOpen}
             >
               <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M4 6h16M4 12h16M4 18h16" />
@@ -96,12 +103,12 @@ export default function Header() {
           />
           <div className="fixed inset-x-0 top-[var(--nav-height)] z-50 bg-white border-t border-border lg:hidden shadow-lg">
             <div className="max-w-7xl mx-auto px-4 py-3 flex items-center justify-between border-b border-border">
-              <span className="text-sm font-semibold text-text-body">Menü</span>
+              <span className="text-sm font-semibold text-text-body">{t('nav.menu')}</span>
               <button
                 type="button"
                 onClick={() => setMobileOpen(false)}
                 className="rounded-full p-2 text-text-muted hover:bg-surface-cream transition-colors"
-                aria-label="Close menu"
+                aria-label={t('nav.closeMenu')}
               >
                 <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M6 18L18 6M6 6l12 12" />
@@ -109,7 +116,7 @@ export default function Header() {
               </button>
             </div>
             <nav className="max-w-7xl mx-auto px-4 py-4 flex flex-col gap-1">
-              {NAV_LINKS.map(({ href, key, label }) => (
+              {NAV_LINKS.map(({ href, key }) => (
                 <Link
                   key={href}
                   href={href}
@@ -120,7 +127,7 @@ export default function Header() {
                       : 'text-text-muted hover:bg-surface-cream hover:text-primary'
                   }`}
                 >
-                  {label ?? t(key!)}
+                  {t(key)}
                 </Link>
               ))}
             </nav>

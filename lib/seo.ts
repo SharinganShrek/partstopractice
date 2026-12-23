@@ -1,15 +1,37 @@
 import type { Metadata } from 'next';
 import { courseMetaDescription } from './course-copy';
 import { getCourseById, type Course } from './courses';
-import { LANGUAGES, type SupportedLanguage } from './i18n/config';
+import { DEFAULT_LANGUAGE, LANGUAGES, type SupportedLanguage } from './i18n/config';
+import translations from './i18n/translations';
 
 export const SITE_URL = 'https://first.partstopractice.org';
 export const SITE_NAME = 'FIRST Parts to Practice';
 
-export const HOME_TITLE = 'FIRST FTC, FRC ve FLL Dersleri | Khan Academy Türkçe';
+export const HOME_TITLE = 'FIRST Robotics Lessons for FLL, FTC and FRC | Khan Academy Türkçe';
 
-export const HOME_DESCRIPTION =
-  'IMC#4191 ve Khan Academy Türkçe ile ücretsiz FIRST dersleri: FTC, FRC ve FLL video anlatımı, quiz ve 13 dilde robotik eğitimi.';
+export const HOME_DESCRIPTION = translations[DEFAULT_LANGUAGE]['hero.description'];
+
+const indexSections = {
+  '/': 'hero',
+  '/courses': 'courses',
+  '/tests': 'quizzes',
+  '/submit': 'submit',
+} as const;
+
+export function indexPageCopy(path: keyof typeof indexSections, lang: SupportedLanguage) {
+  const section = indexSections[path];
+  const copy = translations[lang];
+  const title = path === '/' ? HOME_TITLE : `${copy[`${section}.title`]} | ${SITE_NAME}`;
+  return {
+    title: path === '/' && lang !== 'en' ? `${copy['courses.title']} | ${SITE_NAME}` : title,
+    description: copy[`${section}.description`],
+  };
+}
+
+export function indexPageMetadata(path: keyof typeof indexSections): Metadata {
+  const { title, description } = indexPageCopy(path, DEFAULT_LANGUAGE);
+  return pageMetadata({ title, absoluteTitle: title, description, path, lang: DEFAULT_LANGUAGE });
+}
 
 export const DEFAULT_KEYWORDS = [
   'Khan Academy',
@@ -36,7 +58,7 @@ const LANG_SET = new Set<string>(LANGUAGES.map((language) => language.code));
 export function parseContentLang(value: string | string[] | undefined): SupportedLanguage {
   const raw = Array.isArray(value) ? value[0] : value;
   if (raw && LANG_SET.has(raw)) return raw as SupportedLanguage;
-  return 'en';
+  return DEFAULT_LANGUAGE;
 }
 
 export function absoluteUrl(path: string): string {
@@ -201,7 +223,7 @@ export function courseJsonLd(course: Course, lang: SupportedLanguage) {
       '@type': 'BreadcrumbList',
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: 'FIRST Parts to Practice', item: SITE_URL },
-        { '@type': 'ListItem', position: 2, name: 'Dersler', item: `${SITE_URL}/courses` },
+        { '@type': 'ListItem', position: 2, name: translations[lang]['nav.courses'], item: `${SITE_URL}/courses` },
         { '@type': 'ListItem', position: 3, name: course.title, item: pageUrl },
       ],
     },
@@ -235,17 +257,15 @@ export function courseJsonLd(course: Course, lang: SupportedLanguage) {
 }
 
 export function programListJsonLd() {
-  const items = [
-    { name: 'FIRST LEGO League (FLL) dersi', path: coursePath(2, 'tr') },
-    { name: 'FIRST Tech Challenge (FTC) dersi', path: coursePath(3, 'tr') },
-    { name: 'FRC takım rolleri dersi', path: coursePath(6, 'tr') },
-    { name: 'FIRST yarışmalarına giriş dersi', path: coursePath(1, 'tr') },
-  ];
+  const items = [1, 2, 3, 6].map((id) => ({
+    name: getCourseById(id, DEFAULT_LANGUAGE)?.title,
+    path: coursePath(id, DEFAULT_LANGUAGE),
+  }));
 
   return {
     '@context': 'https://schema.org',
     '@type': 'ItemList',
-    name: 'FIRST, FTC, FRC ve FLL dersleri',
+    name: translations[DEFAULT_LANGUAGE]['guide.title'],
     itemListElement: items.map((item, index) => ({
       '@type': 'ListItem',
       position: index + 1,

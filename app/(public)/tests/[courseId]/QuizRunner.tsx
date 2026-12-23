@@ -1,33 +1,21 @@
 'use client';
 
-import { useEffect } from 'react';
-import { useParams, useRouter } from 'next/navigation';
 import Link from 'next/link';
-import { getCourseById } from '@/lib/courses';
-import { getTestByCourseId } from '@/lib/tests';
+import type { Course } from '@/lib/courses';
+import type { Question } from '@/lib/tests';
 import TestQuestionCard from '../../../components/TestQuestionCard';
 import PageSection from '../../../components/PageSection';
 import { useLanguage } from '../../../components/LanguageContext';
 import type { SupportedLanguage } from '@/lib/i18n/config';
 
-export default function QuizRunner({ contentLang }: { contentLang: SupportedLanguage }) {
-  const params = useParams();
-  const router = useRouter();
+interface QuizRunnerProps {
+  contentLang: SupportedLanguage;
+  course: Course;
+  questions: Question[];
+}
+
+export default function QuizRunner({ contentLang, course, questions }: QuizRunnerProps) {
   const { t } = useLanguage();
-  const courseId = params.courseId as string;
-
-  const course = getCourseById(courseId, contentLang);
-  const questions = course ? getTestByCourseId(course.id, contentLang) : undefined;
-
-  useEffect(() => {
-    if (!course || !questions?.length) {
-      router.push('/tests');
-    }
-  }, [course, questions, router]);
-
-  if (!course || !questions?.length) {
-    return null;
-  }
 
   return (
     <div className="bg-white min-h-screen">
@@ -41,15 +29,15 @@ export default function QuizRunner({ contentLang }: { contentLang: SupportedLang
           </svg>
           {t('quizzes.backToQuizzes')}
         </Link>
-        <h1 className="font-display text-2xl md:text-3xl font-bold text-text-body">{course.title}</h1>
+        <h1 lang={contentLang} className="font-display text-2xl md:text-3xl font-bold text-text-body">{course.title}</h1>
         <p className="text-sm text-text-muted mt-1">{t('quizzes.practiceQuiz')}</p>
         {course.description && (
-          <p className="text-text-muted text-base leading-relaxed max-w-3xl mt-4">{course.description}</p>
+          <p lang={contentLang} className="text-text-muted text-base leading-relaxed max-w-3xl mt-4">{course.description}</p>
         )}
         <p className="text-text-muted mb-8 mt-4">{t('quizzes.instruction')}</p>
         <div className="space-y-4">
           {questions.map((q, index) => (
-            <TestQuestionCard key={index} question={q} index={index} />
+            <TestQuestionCard key={index} question={q} index={index} contentLang={contentLang} />
           ))}
         </div>
       </PageSection>

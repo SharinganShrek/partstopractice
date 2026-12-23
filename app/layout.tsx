@@ -28,8 +28,8 @@ export const metadata: Metadata = {
   creator: 'IMC#4191',
   openGraph: {
     type: 'website',
-    locale: 'tr_TR',
-    alternateLocale: ['en_US'],
+    locale: 'en_US',
+    alternateLocale: ['tr_TR'],
     url: SITE_URL,
     siteName: SITE_NAME,
     title: HOME_TITLE,

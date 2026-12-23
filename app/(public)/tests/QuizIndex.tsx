@@ -1,27 +1,24 @@
 'use client';
 
+import Image from 'next/image';
 import Link from 'next/link';
 import { motion, useReducedMotion } from 'framer-motion';
 import { getCourses } from '@/lib/courses';
-import { getTestByCourseId } from '@/lib/tests';
+import type { QuizIds } from '@/lib/tests';
 import PageSection from '../../components/PageSection';
-import SectionHeading from '../../components/SectionHeading';
+import { quizPath } from '@/lib/seo';
 import { useLanguage } from '../../components/LanguageContext';
 
-export default function TestsPage() {
+export default function TestsPage({ quizIds }: { quizIds: QuizIds }) {
   const { language, t } = useLanguage();
   const courses = getCourses(language);
   const reduceMotion = useReducedMotion();
 
-  const coursesWithTests = courses.filter((course) => {
-    const questions = getTestByCourseId(course.id, language);
-    return questions && questions.length > 0;
-  });
+  const coursesWithTests = courses.filter((course) => quizIds[language].includes(course.id));
 
   return (
     <div className="bg-white min-h-screen">
       <PageSection variant="white" animate={false}>
-        <SectionHeading title={t('quizzes.title')} subtitle={t('quizzes.description')} />
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
           {coursesWithTests.map((course) => {
             const CardWrapper = reduceMotion ? 'div' : motion.div;
@@ -32,13 +29,15 @@ export default function TestsPage() {
             return (
               <CardWrapper key={course.id} {...motionProps}>
                 <Link
-                  href={`/tests/${course.id}`}
+                  href={quizPath(course.id, language)}
                   className="card card-hover overflow-hidden group block h-full"
                 >
-                  <div className="aspect-[4/3] bg-surface-cream overflow-hidden">
-                    <img
+                  <div className="relative aspect-[4/3] bg-surface-cream overflow-hidden">
+                    <Image
+                      fill
+                      sizes="(min-width: 1280px) 395px, (min-width: 1024px) 33vw, (min-width: 768px) 50vw, 100vw"
                       src={course.thumbnail}
-                      alt={course.title}
+                      alt=""
                       className="w-full h-full object-contain p-4 transition-transform duration-500 group-hover:scale-105"
                     />
                   </div>

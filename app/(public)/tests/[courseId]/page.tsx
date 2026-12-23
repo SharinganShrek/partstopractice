@@ -17,7 +17,7 @@ export async function generateMetadata({ params, searchParams }: QuizProps): Pro
   const course = getCourseById(courseId, contentLang);
   const questions = course ? getTestByCourseId(course.id, contentLang) : undefined;
   if (!course || !questions?.length) {
-    return { title: 'Quiz bulunamadı', robots: { index: false, follow: false } };
+    return { title: contentLang === 'tr' ? 'Quiz bulunamadı' : 'Quiz not found', robots: { index: false, follow: false } };
   }
   return quizPageMetadata(course, contentLang);
 }
@@ -30,5 +30,12 @@ export default async function Page({ params, searchParams }: QuizProps) {
   const questions = course ? getTestByCourseId(course.id, contentLang) : undefined;
   if (!course || !questions?.length) notFound();
 
-  return <QuizRunner contentLang={contentLang} />;
+  return (
+    <QuizRunner
+      key={`${contentLang}-${course.id}`}
+      contentLang={contentLang}
+      course={course}
+      questions={questions}
+    />
+  );
 }

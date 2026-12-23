@@ -1,40 +1,25 @@
 'use client';
 
-import { useEffect } from 'react';
-import { useParams, useRouter } from 'next/navigation';
 import Link from 'next/link';
-import { getCourseById } from '@/lib/courses';
-import { getTestByCourseId } from '@/lib/tests';
+import { getCourses, type Course } from '@/lib/courses';
+import { coursePath, quizPath } from '@/lib/seo';
+import type { Question } from '@/lib/tests';
 import CourseTest from '../../../components/CourseTest';
 import PageSection from '../../../components/PageSection';
 import { useLanguage } from '../../../components/LanguageContext';
 import type { SupportedLanguage } from '@/lib/i18n/config';
 
-const relatedLessons = [
-  { id: 1, label: 'FIRST dersi' },
-  { id: 2, label: 'FLL dersi' },
-  { id: 3, label: 'FTC dersi' },
-  { id: 6, label: 'FRC dersi' },
-];
+interface CourseLessonProps {
+  contentLang: SupportedLanguage;
+  course: Course;
+  questions?: Question[];
+}
 
-export default function CourseLesson({ contentLang }: { contentLang: SupportedLanguage }) {
-  const params = useParams();
-  const router = useRouter();
-  const { t } = useLanguage();
-  const courseId = params.id as string;
-
-  const course = getCourseById(courseId, contentLang);
-  const questions = course ? getTestByCourseId(course.id, contentLang) : undefined;
-
-  useEffect(() => {
-    if (!course) {
-      router.push('/courses');
-    }
-  }, [course, router]);
-
-  if (!course) {
-    return null;
-  }
+export default function CourseLesson({ contentLang, course, questions }: CourseLessonProps) {
+  const { language, t } = useLanguage();
+  const relatedLessons = getCourses(contentLang).filter(
+    ({ id }) => id !== course.id && [1, 2, 3, 6].includes(id)
+  );
 
   return (
     <div className="bg-white min-h-screen">
@@ -48,14 +33,10 @@ export default function CourseLesson({ contentLang }: { contentLang: SupportedLa
           </svg>
           {t('courses.backToCourses')}
         </Link>
-        <h1 className="font-display text-2xl md:text-3xl font-bold text-text-body mb-4">{course.title}</h1>
-        <p className="text-sm text-text-muted mb-4">
-          {contentLang === 'tr'
-            ? 'IMC#4191 ve Khan Academy Türkçe iş birliğiyle hazırlanan ücretsiz FIRST dersi.'
-            : 'A free FIRST lesson from IMC#4191 and Khan Academy Türkçe.'}
-        </p>
+        <h1 lang={contentLang} className="font-display text-2xl md:text-3xl font-bold text-text-body mb-4">{course.title}</h1>
+        <p className="text-sm text-text-muted mb-4">{t('hero.subtitle')}</p>
         {course.description && (
-          <p className="text-text-muted text-base leading-relaxed max-w-3xl mb-8">{course.description}</p>
+          <p lang={contentLang} className="text-text-muted text-base leading-relaxed max-w-3xl mb-8">{course.description}</p>
         )}
 
         <div className="card overflow-hidden shadow-md mb-8">
@@ -66,7 +47,7 @@ export default function CourseLesson({ contentLang }: { contentLang: SupportedLa
             {course.youtubeId ? (
               <iframe
                 className="w-full h-full"
-                src={`https://www.youtube.com/embed/${course.youtubeId}?rel=0`}
+                src={`https://www.youtube.com/embed/${course.youtubeId}?rel=0&hl=${language}`}
                 title={course.title}
                 allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
                 allowFullScreen
@@ -83,29 +64,27 @@ export default function CourseLesson({ contentLang }: { contentLang: SupportedLa
         </div>
 
         {questions && questions.length > 0 ? (
-          <CourseTest questions={questions} courseTitle={course.title} />
+          <CourseTest questions={questions} courseTitle={course.title} contentLang={contentLang} />
         ) : (
           <div className="card p-8 text-center text-text-muted">{t('course.noQuiz')}</div>
         )}
 
-        <nav className="mt-10 flex flex-wrap gap-x-6 gap-y-3 text-sm font-semibold" aria-label="Related lessons">
-          {relatedLessons
-            .filter((lesson) => lesson.id !== course.id)
-            .map((lesson) => (
-              <Link
-                key={lesson.id}
-                href={`/courses/${lesson.id}?contentLang=${contentLang}`}
-                className="text-primary hover:text-primary-dark"
-              >
-                {lesson.label}
-              </Link>
-            ))}
-          <Link
-            href={`/tests/${course.id}?contentLang=${contentLang}`}
-            className="text-primary hover:text-primary-dark"
-          >
-            {t('courses.practiceQuiz')}
-          </Link>
+        <nav className="mt-10 flex flex-wrap gap-x-6 gap-y-3 text-sm font-semibold" aria-label={t('nav.courses')}>
+          {relatedLessons.map((lesson) => (
+            <Link
+              key={lesson.id}
+              href={coursePath(lesson.id, contentLang)}
+              lang={contentLang}
+              className="text-primary hover:text-primary-dark"
+            >
+              {lesson.title}
+            </Link>
+          ))}
+          {!!questions?.length && (
+            <Link href={quizPath(course.id, contentLang)} className="text-primary hover:text-primary-dark">
+              {t('courses.practiceQuiz')}
+            </Link>
+          )}
         </nav>
       </PageSection>
     </div>
