@@ -66,6 +66,26 @@ for (const path of ['/', '/courses']) {
   });
 }
 
+test('the homepage puts the catalog directly below the hero only on mobile', async ({ page }) => {
+  await page.goto('/');
+  await expect(page.locator('#video-lang-filter')).toHaveCount(1);
+  for (const width of [375, 767, 768, 1366]) {
+    await page.setViewportSize({ width, height: 812 });
+    const order = await page.locator('main section').evaluateAll(sections =>
+      sections.sort((a, b) => a.getBoundingClientRect().top - b.getBoundingClientRect().top)
+        .map(section => {
+          if (section.querySelector('h1')) return 'hero';
+          if (section.querySelector('#video-lang-filter')) return 'catalog';
+          if (section.querySelector('#stats-heading')) return 'stats';
+          return section.id;
+        })
+    );
+    expect(order).toEqual(width < 768
+      ? ['hero', 'catalog', 'stats', 'programlar']
+      : ['hero', 'stats', 'programlar', 'catalog']);
+  }
+});
+
 test('guide, lesson, quiz and quiz index retain the correct language', async ({ page }) => {
   await page.goto('/');
   await selectLanguage(page, 'tr');

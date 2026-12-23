@@ -8,9 +8,13 @@ export default function Home() {
   return (
     <div className="bg-white min-h-screen -mt-[var(--nav-height)]">
       <HomeHero />
-      <StatsStrip />
-      <ProgramGuide />
-      <CoursesBrowser onHomePage quizIds={getQuizIds()} />
+      <div className="max-md:flex max-md:flex-col-reverse max-md:[reading-flow:flex-visual]">
+        <div>
+          <StatsStrip />
+          <ProgramGuide />
+        </div>
+        <CoursesBrowser onHomePage quizIds={getQuizIds()} />
+      </div>
     </div>
   );
 }
