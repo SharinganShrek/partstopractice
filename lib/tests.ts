@@ -43,6 +43,18 @@ const testsByLang: Record<SupportedLanguage, CourseTest[]> = {
 
 const OPTION_KEYS = ['A', 'B', 'C', 'D'] as const;
 
+export type QuizIds = Record<SupportedLanguage, number[]>;
+
+/** Send the catalog only the IDs, keeping the full question banks on the server. */
+export function getQuizIds(): QuizIds {
+  return Object.fromEntries(
+    Object.entries(testsByLang).map(([language, tests]) => [
+      language,
+      tests.filter((test) => test.questions.length > 0).map((test) => test.courseId),
+    ])
+  ) as QuizIds;
+}
+
 /** Rotate options so the correct answer is evenly distributed across A/B/C/D. */
 export function applyBalancedOptionRotation(
   question: Question,

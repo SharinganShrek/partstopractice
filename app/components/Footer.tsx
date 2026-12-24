@@ -5,7 +5,7 @@ import Image from 'next/image';
 import { useLanguage } from './LanguageContext';
 
 export default function Footer() {
-  const { t } = useLanguage();
+  const { language, t } = useLanguage();
 
   return (
     <footer className="bg-primary text-white">
@@ -16,9 +16,9 @@ export default function Footer() {
               <Image
                 src="/imc-4191-logo.png"
                 alt="IMC 4191"
-                width={56}
+                width={83}
                 height={56}
-                className="h-14 w-14 rounded-md object-cover"
+                className="h-14 w-auto object-contain"
               />
               <div>
                 <p className="font-display font-bold text-lg leading-none">#4191</p>
@@ -26,6 +26,7 @@ export default function Footer() {
               </div>
             </div>
             <p className="text-sm text-white/75 leading-relaxed">{t('hero.subtitle')}</p>
+            <p className="text-sm text-white/75 leading-relaxed mt-3">{t('footer.blurb')}</p>
           </div>
           <div>
             <h3 className="text-sm font-semibold text-white mb-4">{t('footer.quickLinks')}</h3>
@@ -48,6 +49,35 @@ export default function Footer() {
               <li>
                 <Link href="/submit" className="text-white/75 hover:text-white transition-colors">
                   {t('footer.submitVideo')}
+                </Link>
+              </li>
+              <li>
+                <Link
+                  href={`/courses/3?contentLang=${language}`}
+                  className="text-white/75 hover:text-white transition-colors"
+                >
+                  FIRST Tech Challenge (FTC)
+                </Link>
+              </li>
+              <li>
+                <Link
+                  href={`/courses/6?contentLang=${language}`}
+                  className="text-white/75 hover:text-white transition-colors"
+                >
+                  FIRST Robotics Competition (FRC)
+                </Link>
+              </li>
+              <li>
+                <Link
+                  href={`/courses/2?contentLang=${language}`}
+                  className="text-white/75 hover:text-white transition-colors"
+                >
+                  FIRST LEGO League (FLL)
+                </Link>
+              </li>
+              <li>
+                <Link href="/#programlar" className="text-white/75 hover:text-white transition-colors">
+                  {t('guide.title')}
                 </Link>
               </li>
             </ul>

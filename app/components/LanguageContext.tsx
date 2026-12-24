@@ -6,57 +6,68 @@ import {
   useState,
   useEffect,
   useCallback,
+  useSyncExternalStore,
   type ReactNode,
 } from 'react';
-import type { SupportedLanguage } from '@/lib/i18n/config';
-import { DEFAULT_LANGUAGE } from '@/lib/i18n/config';
+import { DEFAULT_LANGUAGE, getLanguageInfo, LANGUAGES, type SupportedLanguage } from '@/lib/i18n/config';
 import translations from '@/lib/i18n/translations';
 
 interface LanguageContextValue {
   language: SupportedLanguage;
+  selectionId: number;
   setLanguage: (lang: SupportedLanguage) => void;
-  /** Translate a UI key. Returns the key itself if missing. */
   t: (key: string) => string;
 }
 
 const LanguageContext = createContext<LanguageContextValue>({
   language: DEFAULT_LANGUAGE,
+  selectionId: 0,
   setLanguage: () => {},
   t: (key) => key,
 });
 
 const STORAGE_KEY = 'ptp-language';
 
+function readLanguage() {
+  try {
+    const stored = localStorage.getItem(STORAGE_KEY);
+    return LANGUAGES.find(({ code }) => code === stored)?.code ?? DEFAULT_LANGUAGE;
+  } catch {
+    return DEFAULT_LANGUAGE;
+  }
+}
+
+function subscribe(onChange: () => void) {
+  window.addEventListener('storage', onChange);
+  return () => window.removeEventListener('storage', onChange);
+}
+
 export function LanguageProvider({ children }: { children: ReactNode }) {
-  const [language, setLanguageState] = useState<SupportedLanguage>(DEFAULT_LANGUAGE);
-  const [ready, setReady] = useState(false);
+  const savedLanguage = useSyncExternalStore(subscribe, readLanguage, () => DEFAULT_LANGUAGE);
+  const [selection, setSelection] = useState<{ language?: SupportedLanguage; id: number }>({ id: 0 });
+  const language = selection.language ?? savedLanguage;
 
   useEffect(() => {
-    const stored = localStorage.getItem(STORAGE_KEY) as SupportedLanguage | null;
-    if (stored && translations[stored]) {
-      setLanguageState(stored);
-    }
-    setReady(true);
-  }, []);
+    document.documentElement.lang = language;
+    document.documentElement.dir = getLanguageInfo(language).dir;
+  }, [language]);
 
   const setLanguage = useCallback((lang: SupportedLanguage) => {
-    setLanguageState(lang);
-    localStorage.setItem(STORAGE_KEY, lang);
+    setSelection((previous) => ({ language: lang, id: previous.id + 1 }));
+    try {
+      localStorage.setItem(STORAGE_KEY, lang);
+    } catch {
+      // The in-memory selection still works when the browser blocks storage.
+    }
   }, []);
 
   const t = useCallback(
-    (key: string): string => {
-      return translations[language]?.[key] ?? translations.en[key] ?? key;
-    },
+    (key: string) => translations[language][key] ?? translations.en[key] ?? key,
     [language]
   );
 
-  if (!ready) {
-    return null;
-  }
-
   return (
-    <LanguageContext.Provider value={{ language, setLanguage, t }}>
+    <LanguageContext.Provider value={{ language, selectionId: selection.id, setLanguage, t }}>
       {children}
     </LanguageContext.Provider>
   );

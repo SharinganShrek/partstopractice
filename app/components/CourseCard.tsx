@@ -1,17 +1,20 @@
 'use client';
 
+import Image from 'next/image';
 import Link from 'next/link';
 import { motion, useReducedMotion } from 'framer-motion';
 import type { CourseWithContentLang } from '@/lib/courses';
 import { getLanguageInfo } from '@/lib/i18n/config';
+import { coursePath, quizPath } from '@/lib/seo';
 import { useLanguage } from './LanguageContext';
 
 interface CourseCardProps {
   course: CourseWithContentLang;
+  hasQuiz: boolean;
   showLangFlag?: boolean;
 }
 
-export default function CourseCard({ course, showLangFlag = false }: CourseCardProps) {
+export default function CourseCard({ course, hasQuiz, showLangFlag = false }: CourseCardProps) {
   const { t } = useLanguage();
   const reduceMotion = useReducedMotion();
 
@@ -25,7 +28,7 @@ export default function CourseCard({ course, showLangFlag = false }: CourseCardP
         !course.youtubeId ? 'opacity-60' : ''
       }`}
     >
-      <Link href={`/courses/${course.id}?contentLang=${course.contentLang}`} className="block flex-1">
+      <Link href={coursePath(course.id, course.contentLang)} lang={course.contentLang} className="block flex-1">
         <div className="aspect-[4/3] relative bg-surface-cream overflow-hidden">
           {showLangFlag && (
             <span
@@ -47,9 +50,11 @@ export default function CourseCard({ course, showLangFlag = false }: CourseCardP
               ))}
             </div>
           )}
-          <img
+          <Image
+            fill
+            sizes="(min-width: 1280px) 395px, (min-width: 1024px) 33vw, (min-width: 768px) 50vw, 100vw"
             src={course.thumbnail}
-            alt={course.title}
+            alt=""
             className="w-full h-full object-contain p-4 transition-transform duration-500 group-hover:scale-105"
           />
         </div>
@@ -67,13 +72,14 @@ export default function CourseCard({ course, showLangFlag = false }: CourseCardP
           <span className="rounded-full bg-surface-cream text-primary px-3 py-1 text-xs font-semibold">
             {course.level}
           </span>
-          <Link
-            href={`/tests/${course.id}?contentLang=${course.contentLang}`}
-            onClick={(e) => e.stopPropagation()}
-            className="text-accent-blue hover:text-primary font-semibold text-xs"
-          >
-            {t('courses.practiceQuiz')} →
-          </Link>
+          {hasQuiz && (
+            <Link
+              href={quizPath(course.id, course.contentLang)}
+              className="text-accent-blue hover:text-primary font-semibold text-xs"
+            >
+              {t('courses.practiceQuiz')} →
+            </Link>
+          )}
         </div>
         {course.duration && (
           <span className="text-text-muted text-xs tabular-nums">{course.duration}</span>

@@ -1,3 +1,4 @@
+import { courseSummary } from './course-copy';
 import { LANGUAGES, type SupportedLanguage } from './i18n/config';
 
 import coursesTr from './i18n/courses.tr';
@@ -55,9 +56,12 @@ const COURSE_TAGS: Record<number, string[]> = {
 };
 
 // Inject tags into all courses dynamically
-Object.values(coursesByLang).forEach(courseList => {
-  courseList.forEach(course => {
+(Object.entries(coursesByLang) as [SupportedLanguage, Course[]][]).forEach(([lang, courseList]) => {
+  courseList.forEach((course) => {
     course.tags = COURSE_TAGS[course.id] || [];
+    if (!course.description) {
+      course.description = courseSummary(course.id, lang);
+    }
   });
 });
 

@@ -18,6 +18,19 @@ bun dev
 
 Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
+## Test the public catalog
+
+The browser tests run against a local production build. They check the site and video language selectors, lesson and quiz links, mobile navigation, and the summer course sign-in messages. The tests mock sign-in requests and block external players and analytics.
+
+```bash
+npm ci
+npx playwright install chromium
+npm run build
+npm run test:catalog
+```
+
+Playwright starts the app on [127.0.0.1:34191](http://127.0.0.1:34191) or reuses an existing local preview. Rebuild and restart that preview after editing the app. To use an installed Chromium binary, set `PLAYWRIGHT_CHROMIUM_EXECUTABLE_PATH` to its full path.
+
 You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
 
 This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.

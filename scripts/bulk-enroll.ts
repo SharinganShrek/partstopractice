@@ -65,6 +65,8 @@ ozdemirebru233@gmail.com
 ilknuruzunlar@gmail.com
 dilberhardal@gmail.com
 tanriverdiayberk7606@gmail.com
+bns.4853@gmail.com
+celil_kiroglu@hotmail.com
 `.trim();
 
 const supabaseUrl = process.env.NEXT_PUBLIC_SUPABASE_URL;
